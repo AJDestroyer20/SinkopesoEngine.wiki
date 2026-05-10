@@ -1,22 +1,11 @@
-# Sinkopeso Engine Wiki
+Welcome to the official engine documentation!
 
-Welcome to the official engine documentation.
+## Table of Contents
 
-## Quick Start
-- [Installation]
-- [Getting Started]
-- [Debugging]
-
-## Documentation
-- [Core Systems]
-- [Advanced Features]
-- [API Reference]
-
-## Guides
-- [Adding Songs]
-- [Creating Characters]
-- [Lua Scripting]
-
-## Troubleshooting
-- [Troubleshooting]
-- [Performance Tips]
+1. [Installation]
+2. [Project Structure]
+3. [Main Systems]
+4. [Debugging]
+5. [Advanced Features]
+6. [API Reference]
+7. [Troubleshooting]
