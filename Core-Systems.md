@@ -1,5 +1,3 @@
-# Core Systems (basic)
-
 ### 1. Conductor (Timing System)
 
 ```haxe
