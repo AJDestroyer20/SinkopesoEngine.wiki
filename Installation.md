@@ -1,5 +1,3 @@
-## Installation
-
 ### Requirements
 ```bash
 #Haxe 4.3.0+
@@ -17,6 +15,7 @@ haxelib install linc_luajit
 haxelib install discord_rpc
 haxelib git away3d https://github.com/openfl/away3d
 ```
+or just run the **setup.bat/sh** file
 
 ### Compilation
 ```bash
