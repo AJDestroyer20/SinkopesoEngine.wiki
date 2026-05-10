@@ -1,5 +1,3 @@
-# Debugging
-
 ### Global Debug Mode
 
 ```haxe
@@ -27,7 +25,7 @@ trace('Current anim: ${animation.curAnim.name}');
 trace('Hold timer: ${holdTimer}');
 ```
 
-#### Driver Debug
+#### Conductor Debug
 ```haxe
 // In any MusicBeatState
 override function stepHit()
